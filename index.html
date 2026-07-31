@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome To My World</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    background:linear-gradient(-45deg,#ff0080,#7928ca,#2af598,#00c6ff,#ffb347);
+    background-size:500% 500%;
+    animation:bgMove 12s ease infinite;
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.card{
+    width:700px;
+    max-width:90%;
+    padding:50px;
+    text-align:center;
+    border-radius:25px;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.3);
+    box-shadow:0 20px 40px rgba(0,0,0,.3);
+    color:white;
+}
+
+.logo{
+    font-size:70px;
+    margin-bottom:20px;
+}
+
+h1{
+    font-size:55px;
+    text-shadow:0 0 20px rgba(255,255,255,.8);
+    margin-bottom:15px;
+}
+
+p{
+    font-size:22px;
+    opacity:.95;
+    margin-bottom:35px;
+}
+
+button{
+    padding:16px 45px;
+    font-size:18px;
+    border:none;
+    border-radius:50px;
+    background:white;
+    color:#6a11cb;
+    cursor:pointer;
+    font-weight:bold;
+    transition:.3s;
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+button:hover{
+    transform:translateY(-5px) scale(1.05);
+    background:#ffe600;
+    color:#000;
+}
+
+#msg{
+    margin-top:30px;
+    font-size:24px;
+    font-weight:bold;
+    color:#fff;
+    text-shadow:0 0 10px #fff;
+}
+
+.footer{
+    margin-top:35px;
+    font-size:15px;
+    opacity:.8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="logo">🚀🌍</div>
+
+    <h1>Welcome To My World</h1>
+
+    <p>
+        Cloud Computing • Docker • Kubernetes • DevOps • Google Cloud Platform
+    </p>
+
+    <button onclick="showMessage()">
+        Enter My World ✨
+    </button>
+
+    <div id="msg"></div>
+
+    <div class="footer">
+        Designed with ❤️ for Cloud & DevOps
+    </div>
+
+</div>
+
+<script>
+function showMessage(){
+    document.getElementById("msg").innerHTML =
+    "🎉 Welcome! Explore the amazing world of Cloud, DevOps, Docker & Kubernetes!";
+}
+</script>
+
+</body>
+</html>
